@@ -3,7 +3,7 @@ A lightweight warehouse management system for tracking a home food stockpile: ex
 # Features
 * **Item ranking:** Automated sorting based on expiration date, status, and physical accessibility (calculated by the weight of boxes obstructing the target item).
 * **Graph box model:** A directed acyclic graph (DAG) models the physical blockages of the box stacks
-* **Analytics:** Visual activity heatmaps, linear regression modeling, and statistical drift detection in item counts.
+* **Analytics:** Visual activity heatmaps, climate, expiration and co-occurrence analysis.
 
 # Tech Stack
 * **Database / Queries:** SQLite

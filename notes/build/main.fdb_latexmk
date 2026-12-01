@@ -1,11 +1,11 @@
 # Fdb version 4
-["pdflatex"] 1792882984.3707 "c:/Documents/python projects/wms/notes/main.tex" "build/main.pdf" "main" 1792882987.14688 0
+["pdflatex"] 1796169067.34937 "c:/Documents/python projects/wms/notes/main.tex" "build/main.pdf" "main" 1796169070.02405 0
   "bounds_comparison.pdf" 1785102544 118178 4adf2c328b4d293d21dca655fb2320a2 ""
   "box_muller.tex" 1786751570 7102 89f5fc3ea2075736bb7c32955802643b ""
-  "build/main.aux" 1792882986 5216 a8700541b3e31f8a2f960458abeba19f "pdflatex"
-  "build/main.out" 1792882986 1480 bc7806d43d4daf91dbbef5660671665f "pdflatex"
-  "build/main.toc" 1792882986 857 3d2671da9c5614fb8214d76f60d74f9a "pdflatex"
-  "c:/Documents/python projects/wms/notes/main.tex" 1792882817 1700 73876eb054f33c93201575b0c6094751 ""
+  "build/main.aux" 1796169069 5216 a8700541b3e31f8a2f960458abeba19f "pdflatex"
+  "build/main.out" 1796169069 1480 bc7806d43d4daf91dbbef5660671665f "pdflatex"
+  "build/main.toc" 1796169069 857 3d2671da9c5614fb8214d76f60d74f9a "pdflatex"
+  "c:/Documents/python projects/wms/notes/main.tex" 1796169049 1579 d248a48e1a2f6b65155d040542f5a941 ""
   "c:/Users/nknwn/.texlive2025/texmf-var/fonts/tfm/lh/lh-t2a/labx0600.tfm" 1786654490 3328 53593f1a01a3d91a061bfab3b9495e9f ""
   "c:/Users/nknwn/.texlive2025/texmf-var/fonts/tfm/lh/lh-t2a/labx0800.tfm" 1786654489 3312 b8ab24c48b05dd87fb4dc8a3f4f2271a ""
   "c:/Users/nknwn/.texlive2025/texmf-var/fonts/tfm/lh/lh-t2a/labx1200.tfm" 1777807074 3308 eee81981029f67083258db36df06e523 ""
@@ -233,7 +233,7 @@
   "hierarchical_clustering.tex" 1791418866 1629 a11074ce11ce09334f469a6ea6390d7b ""
   "hoeffding.pdf" 1785102540 117891 e639de0303e0bee99c96cac3bca93343 ""
   "linear_regression.tex" 1786821984 17269 7358de56585d5328388704aed8459f7f ""
-  "main.tex" 1792882817 1700 73876eb054f33c93201575b0c6094751 ""
+  "main.tex" 1796169049 1579 d248a48e1a2f6b65155d040542f5a941 ""
   "valleys.tex" 1790202725 3613 d62387f1cc258a3fef352ef1aef8d37d ""
   (generated)
   "build/main.aux"

@@ -2,6 +2,8 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { ValueNode, build_graph, compute_costs, detect_cycle, topological_sort, transitive_closure, type AdjacencyList, type Node } from "../algorithms/graph_utils.js"
 
+// TODO: claude says in this deterministic structure, the topological sort is just the list of ordered vertices (e.g. [1, 2, 3, 4 ....]). 
+// should not be an issue because the graph is later converted into the pred, succ structure which does not operate in terms of indices
 function random_graph(p: number, size: number) {
     const adjacency: number[][] = new Array(size);
     const adjacency_list: AdjacencyList = [];

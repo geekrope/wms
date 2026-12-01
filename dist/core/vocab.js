@@ -63,7 +63,7 @@ const LOCALES = {
         page_title_stats: "INVENTORY ANALYTICS",
         label_date_filter: "EXPIRES WITHIN THE RANGE",
         log_add_cat: "ADDED \"{val}\" TO LOG.",
-        log_add_cat_fail: "FAILED TO ADD CATEGORY: ALREADY EXISTS",
+        log_add_cat_fail: "FAILED TO ADD CATEGORY",
         log_delete_cat: "DELETED CATEGORY \"{val}\"",
         log_delete_cat_fail: "FAILED TO DELETE CATEGORY",
         log_add_item: "ITEM {cat} UNTIL {date} REGISTERED IN BOX {box}",

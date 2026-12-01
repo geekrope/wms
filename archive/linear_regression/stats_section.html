@@ -1,0 +1,48 @@
+                <div class="card">
+                    <h2>📊 <span data-locale="page_title_stats"></span></h2>
+
+                    <p style="text-indent: 30px;">
+                        We want to test the series for the presence of persistent trend. One approach would be to fit a
+                        linear regression to the item counts and perform a t-test:
+                        \[t = \frac{\hat{\beta_1} - 0}{\mathrm{SE}(\beta_1)} \sim t_{n - 2}\]
+                        which is t-distributed under the null hypothesis \(H_0: \beta_1 = 0\)
+                        <sup>
+                            <a style="font-size: 10px;" href="./notes/build/main.pdf#section.2">[1]</a>
+                        </sup>.
+                    </p>
+                    <br />
+                    <p style="text-indent: 30px;">
+                        However the process exhibits a random walk behavior as \(Y_t = Y_{t-1} + \Delta_t\), where we
+                        assume
+                        the deltas to be
+                        <span style="font-style: italic;">
+                            i.i.d.
+                        </span>
+                        normal with mean \(\mu\) and
+                        variance \(\sigma^2\). We test the hypothesis \(H_0: \mu \geq 0\) against \(H_1: \mu
+                        &lt; 0\) using the t-statistic. For this we use the decomposition \(\Delta_t=\mu +
+                        \varepsilon_t\)
+                        and fit 1-d linear regression (degenerate case of linear regression) to determine the
+                        parameter \(\mu\). The closed form solution is given by \(\hat{\mu}=\overline{\Delta}\) and
+                        the t-statistic in this case has \(n-1\) degrees of freedom
+                        \[t=\frac{\overline{\Delta}}{\sqrt{\frac{1}{n - 1}\sum_{t=1}^{n} (\Delta_t -
+                        \overline{\Delta})^2} / \sqrt{n}} \sim t_{n - 1}\]
+                    </p>
+                    <br />
+                    <p style="text-indent: 30px; margin-bottom: 10px;">
+                        We perform the drift test on the deltas and plot an OLS fit of the counts for visual reference only: its quality does not depend on the distribution of the residuals, and it still minimizes the in-sample MSE regardless of the residual independence.
+                    </p>
+
+                    <div id="analyticsCategoryInputContainer" class="form-group"></div>
+                    <div class="form-group">
+                        <label for="analyticsCutoffSlider">cutoff</label>
+                        <input type="range" id="analyticsCutoffSlider" min="0" max="1" value="0" step="0.001">
+                    </div>
+                    <div id="analyticsDriftTrend" style="text-align: center; font-size:20px"></div>
+                    <hr class="section-divider">
+                    <div id="analyticsChartContainer" style="width: 100%; max-height: 400px;"></div>
+                    <hr class="section-divider">
+                    <div id="analyticsResidualsContainer" style="width: 100%; max-height: 400px;"></div>
+                    <hr class="section-divider">
+                    <div id="analyticsQQContainer" style="width: 100%; max-height: 400px;"></div>
+                </div>
